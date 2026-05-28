@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#151c27",
+                        "inverse-primary": "#6bd8cb",
+                        "secondary": "#3755c3",
+                        "primary-container": "#008378",
+                        "outline": "#6d7a77",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#b05e3d",
+                        "on-primary-fixed-variant": "#005049",
+                        "on-secondary-fixed": "#001453",
+                        "on-primary-fixed": "#00201d",
+                        "surface-variant": "#dce2f3",
+                        "tertiary": "#924628",
+                        "surface-bright": "#f9f9ff",
+                        "surface-dim": "#d3daea",
+                        "on-tertiary-fixed": "#370e00",
+                        "inverse-on-surface": "#ebf1ff",
+                        "outline-variant": "#bcc9c6",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbce",
+                        "primary": "#00685f",
+                        "surface-container": "#e7eefe",
+                        "surface": "#f9f9ff",
+                        "on-surface-variant": "#3d4947",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#89f5e7",
+                        "background": "#f9f9ff",
+                        "on-tertiary-fixed-variant": "#773215",
+                        "secondary-container": "#708cfd",
+                        "tertiary-fixed-dim": "#ffb59a",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-tint": "#006a61",
+                        "on-tertiary-container": "#fffbff",
+                        "on-secondary-container": "#00217a",
+                        "inverse-surface": "#2a313d",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary-container": "#f4fffc",
+                        "on-secondary-fixed-variant": "#173bab",
+                        "secondary-fixed-dim": "#b8c4ff",
+                        "primary-fixed-dim": "#6bd8cb",
+                        "surface-container-highest": "#dce2f3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e2e8f8",
+                        "on-surface": "#151c27",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "margin-desktop": "32px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-xl-mobile": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-xl-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex items-center justify-center px-margin-mobile md:px-margin-desktop">
+<!-- Login Container -->
+<main class="w-full max-w-[480px] flex flex-col items-center">
+<!-- Header / Logo Section -->
+<div class="mb-stack-lg flex flex-col items-center text-center">
+<div class="flex items-center gap-2 mb-stack-sm">
+<span class="material-symbols-outlined text-primary text-[40px]" style="font-variation-settings: 'FILL' 1;">directions_bus</span>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight">VéXeNhanh</h1>
+</div>
+<div class="inline-flex items-center px-3 py-1 bg-primary/10 text-primary rounded-full mb-stack-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Cổng nội bộ</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface-variant max-w-[320px]">
+                Dành cho Admin, Nhân viên và Tài xế
+            </h2>
+</div>
+<!-- Login Form Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-[0_4px_24px_-4px_rgba(0,104,95,0.08)] p-8 md:p-10">
+<form class="space-y-6" onsubmit="return false;">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="email">
+                        Email công ty
+                    </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">mail</span>
+<input class="w-full pl-11 pr-4 py-3 bg-white border border-outline-variant rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200" id="email" name="email" placeholder="name@vexenhanh.vn" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="password">
+                            Mật khẩu
+                        </label>
+<a class="font-label-sm text-label-sm text-primary hover:underline transition-all" href="#">Quên mật khẩu?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">lock</span>
+<input class="w-full pl-11 pr-11 py-3 bg-white border border-outline-variant rounded-lg text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200" id="password" name="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Login Button -->
+<button class="w-full py-4 bg-primary text-on-primary font-headline-sm text-headline-sm rounded-lg hover:bg-primary-container active:scale-[0.98] transition-all duration-200 shadow-md" type="submit">
+                    Đăng nhập
+                </button>
+</form>
+</div>
+<!-- Security Footer -->
+<div class="mt-stack-lg flex items-center justify-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<p class="font-label-sm text-label-sm">Hệ thống bảo mật nội bộ VéXeNhanh</p>
+</div>
+</main>
+<!-- Background Decorative Elements -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden pointer-events-none opacity-40">
+<div class="absolute top-[-10%] right-[-5%] w-[400px] h-[400px] rounded-full bg-primary/5 blur-3xl"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[400px] h-[400px] rounded-full bg-secondary/5 blur-3xl"></div>
+</div>
+</body></html>

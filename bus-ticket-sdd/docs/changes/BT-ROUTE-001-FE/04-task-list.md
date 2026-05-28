@@ -1,0 +1,22 @@
+# Danh Sách Công Việc (Task List) - BT-ROUTE-001-FE
+
+- [x] **Bước 1: Khai báo API Layer**
+  - Tạo mới tệp `src/api/routeApi.js` kết nối đầy đủ các endpoint của Tuyến đường.
+- [x] **Bước 2: Cấu hình Định tuyến & Sidebar**
+  - Thêm các route `/internal/admin/routes` và `/internal/admin/routes/:id` vào `App.jsx`.
+  - Kích hoạt menu "Quản lý tuyến đường" trong `InternalSidebar.jsx` (đổi `disabled` thành `false`).
+- [x] **Bước 3: Tạo các Component phụ trợ**
+  - Tạo `StatusBadge.jsx` hiển thị trạng thái hoạt động tiếng Việt trực quan.
+  - Tạo `RouteTable.jsx` hiển thị bảng dữ liệu tuyến đường, tích hợp phân quyền STAFF (disabled + tooltip).
+  - Tạo `RouteFormModal.jsx` chứa form thêm/sửa, nạp động bến xe đang hoạt động, validate dữ liệu (Regex, trùng bến).
+- [x] **Bước 4: Phát triển Trang Danh Sách Tuyến Đường**
+  - Thiết lập `RouteManagementPage.jsx` tính toán thống kê hệ thống chuẩn xác.
+  - Tạo thanh tìm kiếm và bộ lọc bến khởi hành, bến kết thúc, trạng thái.
+  - Xử lý đồng bộ phân trang Spring Boot 0-based và cơ chế tự động reset trang rỗng.
+- [x] **Bước 5: Phát triển Trang Chi Tiết Tuyến Đường**
+  - Thiết lập `RouteDetailPage.jsx` dạng 2 cột đối xứng (Bến đi - Bến đến).
+  - Định dạng khoảng cách km và thời gian dự kiến (giờ/phút).
+  - Tích hợp chỉnh sửa và toggle trạng thái (ADMIN).
+- [x] **Bước 6: Kiểm tra Biên dịch & Nghiệm thu**
+  - Chạy `npm run build` kiểm tra toàn vẹn mã nguồn.
+  - Soạn thảo tài liệu đặc tả SDD đầy đủ.

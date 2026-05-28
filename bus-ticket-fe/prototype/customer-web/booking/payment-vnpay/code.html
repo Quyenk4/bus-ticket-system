@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d3daea",
+                    "tertiary-fixed-dim": "#ffb59a",
+                    "secondary-fixed-dim": "#b8c4ff",
+                    "on-secondary-fixed": "#001453",
+                    "on-primary-container": "#f4fffc",
+                    "outline": "#6d7a77",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e2e8f8",
+                    "surface-container-low": "#f0f3ff",
+                    "surface-container-highest": "#dce2f3",
+                    "on-surface-variant": "#3d4947",
+                    "tertiary-container": "#b05e3d",
+                    "on-secondary-container": "#00217a",
+                    "inverse-on-surface": "#ebf1ff",
+                    "tertiary-fixed": "#ffdbce",
+                    "surface-bright": "#f9f9ff",
+                    "on-tertiary-fixed": "#370e00",
+                    "on-error": "#ffffff",
+                    "secondary": "#3755c3",
+                    "surface-tint": "#006a61",
+                    "surface-container": "#e7eefe",
+                    "secondary-fixed": "#dde1ff",
+                    "on-tertiary-container": "#fffbff",
+                    "on-primary-fixed-variant": "#005049",
+                    "primary": "#00685f",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#89f5e7",
+                    "on-background": "#151c27",
+                    "primary-fixed-dim": "#6bd8cb",
+                    "background": "#f9f9ff",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#773215",
+                    "outline-variant": "#bcc9c6",
+                    "secondary-container": "#708cfd",
+                    "on-secondary-fixed-variant": "#173bab",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#00201d",
+                    "inverse-surface": "#2a313d",
+                    "inverse-primary": "#6bd8cb",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#dce2f3",
+                    "surface": "#f9f9ff",
+                    "primary-container": "#008378",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#924628",
+                    "on-surface": "#151c27"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "24px",
+                    "container-max": "1280px",
+                    "base": "4px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "stack-sm": "8px",
+                    "margin-desktop": "32px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-xl-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-surface-dim shadow-sm sticky top-0 z-50 h-20">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-full">
+<div class="text-headline-lg font-headline-lg text-primary dark:text-primary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="directions_bus">directions_bus</span>
+<span class="font-extrabold tracking-tight">Bus Ticket System</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant text-label-md font-label-md hover:text-primary transition-colors duration-200" href="#">Search</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant text-label-md font-label-md hover:text-primary transition-colors duration-200" href="#">Schedules</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant text-label-md font-label-md hover:text-primary transition-colors duration-200" href="#">History</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant text-label-md font-label-md hover:text-primary transition-colors duration-200" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-all" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-all" data-icon="account_circle">account_circle</button>
+<div class="h-8 w-[1px] bg-outline-variant mx-2"></div>
+<span class="text-label-md font-label-md font-bold text-primary">Sign In</span>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop py-stack-lg">
+<!-- Progress Steps -->
+<div class="flex items-center justify-center mb-stack-lg">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined" data-icon="check_circle" data-weight="fill">check_circle</span>
+<span class="text-label-md font-bold">Chọn chuyến</span>
+</div>
+<div class="w-16 h-[2px] bg-primary"></div>
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined" data-icon="check_circle" data-weight="fill">check_circle</span>
+<span class="text-label-md font-bold">Thông tin</span>
+</div>
+<div class="w-16 h-[2px] bg-primary"></div>
+<div class="flex items-center gap-2 text-primary">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-md font-bold">3</div>
+<span class="text-label-md font-bold">Thanh toán</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Left Column: Payment QR -->
+<div class="col-span-12 lg:col-span-8 space-y-stack-md">
+<!-- Payment Status Banner -->
+<div class="bg-surface-container-low rounded-xl p-stack-md flex items-center justify-between border-l-4 border-secondary">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="hourglass_empty">hourglass_empty</span>
+</div>
+<div>
+<p class="text-headline-sm font-headline-sm text-on-surface">Trạng thái thanh toán</p>
+<p class="text-body-sm font-body-sm text-secondary font-semibold">Chờ thanh toán...</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Hết hạn sau</p>
+<p class="text-headline-md font-headline-md text-error">14:59</p>
+</div>
+</div>
+<!-- QR Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden">
+<div class="p-stack-lg flex flex-col md:flex-row gap-stack-lg items-center">
+<!-- QR Image Section -->
+<div class="w-full md:w-1/2 flex flex-col items-center justify-center p-stack-md bg-surface-bright rounded-lg border-2 border-dashed border-outline-variant">
+<div class="relative group">
+<img alt="Payment QR Code" class="w-60 h-60 object-contain mix-blend-multiply" data-alt="A clean, high-contrast professional QR code centered on a white minimalist square background. The lighting is flat and even, typical of a high-end digital interface. The surrounding environment is a soft, light-gray professional UI surface. The image represents a secure, modern digital transaction process within a corporate travel application using a primary teal color scheme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRjg0-3U_0QaSfaqfN9U9Y4eNCGsxQG81yKng1WKzcjGtVWas7erw40kzLvZgtsTBO_s0rc6lQib5x4SXHcgLfishl08Cu2xmOfQfAf3Nd1bms_pXt05eHWXKxcnL0GKKeZXmI4NJLTrBdDQrTYk5GZFYetfWAGyS1dWfYZ6XkMjBN-VqXwA2YD7l5wpwMKEo4_yKCyWCXOaeBT06R89MAlXoRpEECS5WHhCSxgfmXbjctmQgkoKR9IBKiARYpByOAuj4oXhKAFiRD"/>
+<div class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="mt-stack-md flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="text-label-md">VNPay Sandbox Secure</span>
+</div>
+</div>
+<!-- Instructions Section -->
+<div class="w-full md:w-1/2 space-y-stack-md">
+<h2 class="text-headline-md font-headline-md text-on-surface">Thanh toán qua VNPay</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                                Quét mã QR bằng ứng dụng ngân hàng hoặc ví điện tử để hoàn tất thanh toán.
+                            </p>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center text-label-sm shrink-0">1</span>
+<p class="text-body-sm font-body-sm text-on-surface">Mở ứng dụng ngân hàng của bạn (VCB, BIDV, Techcombank...)</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center text-label-sm shrink-0">2</span>
+<p class="text-body-sm font-body-sm text-on-surface">Chọn tính năng <span class="font-bold">QR Pay</span></p>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center text-label-sm shrink-0">3</span>
+<p class="text-body-sm font-body-sm text-on-surface">Quét mã QR ở bên trái và xác nhận thanh toán</p>
+</li>
+</ul>
+<div class="pt-stack-md flex flex-col gap-3">
+<button class="w-full bg-primary text-on-primary py-3 px-6 rounded-lg font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="qr_code_2">qr_code_2</span>
+                                    Tạo mã QR thanh toán
+                                </button>
+<button class="w-full border-2 border-primary text-primary py-3 px-6 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-primary/5 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="sync">sync</span>
+                                    Kiểm tra trạng thái thanh toán
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Note Card -->
+<div class="bg-surface-container-highest/30 rounded-xl p-stack-md flex gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+<div>
+<p class="text-label-md font-bold text-on-surface">Lưu ý quan trọng</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Vui lòng không tắt trình duyệt cho đến khi nhận được thông báo kết quả thanh toán thành công. Mã QR chỉ có hiệu lực trong vòng 15 phút.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary Sidebar -->
+<aside class="col-span-12 lg:col-span-4">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 sticky top-24 overflow-hidden">
+<div class="bg-primary-container p-stack-md text-on-primary-container">
+<h3 class="text-headline-sm font-headline-sm">Tóm tắt đơn hàng</h3>
+<p class="text-label-sm opacity-80 uppercase">Mã đơn: #BT-88921-X</p>
+</div>
+<div class="p-stack-md space-y-stack-md">
+<!-- Route Detail -->
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<p class="text-label-md font-bold text-primary">TP. Hồ Chí Minh</p>
+<span class="material-symbols-outlined text-outline-variant" data-icon="trending_flat">trending_flat</span>
+<p class="text-label-md font-bold text-primary">Đà Lạt</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="event">event</span>
+<div>
+<p class="text-label-md font-bold">Thứ Năm, 24 Tháng 10, 2024</p>
+<p class="text-body-sm text-on-surface-variant">Khởi hành: 22:30 • Xe Limousine 22 chỗ</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="airline_seat_recline_extra">airline_seat_recline_extra</span>
+<div>
+<p class="text-label-md font-bold">Số ghế: A12, A13</p>
+<p class="text-body-sm text-on-surface-variant">2 Hành khách</p>
+</div>
+</div>
+</div>
+<hr class="border-outline-variant/30"/>
+<!-- Pricing breakdown -->
+<div class="space-y-2">
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Giá vé (x2)</span>
+<span class="font-medium">960.000đ</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Phí dịch vụ</span>
+<span class="font-medium">15.000đ</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Giảm giá (Khuyến mãi T10)</span>
+<span class="text-error font-medium">-45.000đ</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg p-stack-md flex justify-between items-center">
+<span class="text-headline-sm font-bold text-on-surface">Tổng cộng</span>
+<span class="text-headline-md font-extrabold text-primary">930.000đ</span>
+</div>
+<!-- Amenities -->
+<div class="flex gap-4 justify-center py-2 text-on-surface-variant">
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-[20px]" data-icon="wifi">wifi</span>
+<span class="text-[10px] uppercase font-bold">Wi-Fi</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-[20px]" data-icon="ac_unit">ac_unit</span>
+<span class="text-[10px] uppercase font-bold">Điều hòa</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-[20px]" data-icon="water_drop">water_drop</span>
+<span class="text-[10px] uppercase font-bold">Nước uống</span>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant mt-stack-lg">
+<div class="w-full py-stack-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-stack-md">
+<div class="text-headline-sm font-headline-sm font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="directions_bus">directions_bus</span>
+                Bus Ticket System
+            </div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-secondary transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-secondary transition-colors" href="#">Contact Us</a>
+<a class="text-on-surface-variant text-label-sm font-label-sm hover:text-secondary transition-colors" href="#">FAQs</a>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2024 Bus Ticket System. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

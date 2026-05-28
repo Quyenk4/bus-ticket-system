@@ -1,0 +1,14 @@
+# Backend
+bus-ticket-be/target/
+bus-ticket-be/.idea/
+
+# Frontend
+bus-ticket-fe/node_modules/
+bus-ticket-fe/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# ENV
+.env

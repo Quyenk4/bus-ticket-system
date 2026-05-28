@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00468B;
+  --color-primary-dark: #003366;
+  --color-primary-light: #E6EEF5;
+  
+  --color-secondary: #FF6B00;
+  --color-secondary-dark: #CC5500;
+  --color-secondary-light: #FFF0E5;
+  
+  --font-sans: "Be Vietnam Pro", "Inter", "Roboto", "sans-serif";
+}
+
+:root {
+  font-family: "Be Vietnam Pro", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}

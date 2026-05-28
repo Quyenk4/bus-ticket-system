@@ -1,0 +1,21 @@
+# 04-task-list.md: Danh sách công việc triển khai
+
+- [x] **1. Định nghĩa và Thiết lập Thực thể JPA (Domain)**
+  - [x] Tạo enum `TicketStatus` chứa các giá trị `ISSUED`, `CHECKED_IN`, `CANCELLED`.
+  - [x] Tạo thực thể `Ticket` ánh xạ bảng `tickets` có các index độc nhất trên `code`, `qrCode`.
+- [x] **2. Cấu trúc lớp truyền dữ liệu (DTO)**
+  - [x] Tạo lớp phản hồi chi tiết vé `TicketResponse` kèm nhãn ngôn ngữ tiếng Việt.
+  - [x] Tạo phản hồi kết quả xuất vé `GenerateTicketsResponse`.
+- [x] **3. Lớp Repository kết nối dữ liệu**
+  - [x] Khởi tạo `TicketRepository` kế thừa các phân lớp JPA.
+- [x] **4. Xây dựng dịch vụ nghiệp vụ (Service Layer)**
+  - [x] Triển khai nghiệp vụ xuất vé cho Booking đã thanh toán.
+  - [x] Triển khai nghiệp vụ soát vé có ràng buộc về thời gian khởi hành (120 phút) và trạng thái chuyến xe (`BOARDING`, `RUNNING`).
+  - [x] Triển khai nghiệp vụ hủy vé chỉ ở trạng thái `ISSUED` không giải phóng ghế và hoàn tiền.
+  - [x] Cấu hình tìm kiếm, lọc vé theo nhiều tham số với sắp xếp mặc định (`issuedAt DESC, createdAt DESC`).
+- [x] **5. Tích hợp thanh toán**
+  - [x] Liên kết xuất vé tự động khi nhân viên quầy xác nhận thanh toán thành công trong `PaymentServiceImpl`.
+- [x] **6. Phơi bày API REST & Phân quyền Security**
+  - [x] Xây dựng `TicketController` bọc `@PreAuthorize` đảm bảo phân vai trò an toàn. Tài xế `DRIVER` chỉ được xem thông tin theo mã và thực hiện soát vé.
+- [x] **7. Suite kiểm thử tự động**
+  - [x] Tạo bộ kiểm thử Mockito unit tests `TicketServiceTest` phủ toàn diện các kịch bản thành công và ngoại lệ.

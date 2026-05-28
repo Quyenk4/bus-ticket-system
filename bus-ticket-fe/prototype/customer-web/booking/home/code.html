@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#b8c4ff",
+                    "secondary": "#3755c3",
+                    "surface-tint": "#006a61",
+                    "on-surface-variant": "#3d4947",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#b05e3d",
+                    "surface": "#f9f9ff",
+                    "surface-container-highest": "#dce2f3",
+                    "on-surface": "#151c27",
+                    "inverse-on-surface": "#ebf1ff",
+                    "surface-dim": "#d3daea",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "primary-container": "#008378",
+                    "on-tertiary-fixed": "#370e00",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#ffb59a",
+                    "on-primary-fixed-variant": "#005049",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#001453",
+                    "surface-container-high": "#e2e8f8",
+                    "on-secondary-container": "#00217a",
+                    "tertiary": "#924628",
+                    "secondary-container": "#708cfd",
+                    "surface-container-low": "#f0f3ff",
+                    "surface-variant": "#dce2f3",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#89f5e7",
+                    "on-primary-fixed": "#00201d",
+                    "on-secondary-fixed-variant": "#173bab",
+                    "inverse-surface": "#2a313d",
+                    "outline": "#6d7a77",
+                    "on-tertiary-container": "#fffbff",
+                    "primary-fixed-dim": "#6bd8cb",
+                    "inverse-primary": "#6bd8cb",
+                    "primary": "#00685f",
+                    "tertiary-fixed": "#ffdbce",
+                    "background": "#f9f9ff",
+                    "on-background": "#151c27",
+                    "surface-container": "#e7eefe",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#773215",
+                    "secondary-fixed": "#dde1ff",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#bcc9c6",
+                    "on-primary-container": "#f4fffc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "margin-desktop": "32px",
+                    "stack-lg": "24px",
+                    "base": "4px",
+                    "stack-md": "16px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "stack-sm": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "headline-xl-mobile": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-surface-dim shadow-sm docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="text-headline-lg font-headline-lg text-primary dark:text-primary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="directions_bus">directions_bus</span>
+<span>Bus Ticket System</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Tìm chuyến</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Lịch trình</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Lịch sử</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Hỗ trợ</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container rounded-full border-none focus:ring-2 focus:ring-primary w-48 text-body-sm" placeholder="Tra cứu vé..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-high rounded-full transition-colors" data-icon="notifications">notifications</button>
+<div class="flex items-center gap-2 pl-4 border-l border-outline-variant">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="account_circle" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<span class="hidden sm:block font-label-md text-label-md">Alex Rivera</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative h-[500px] w-full overflow-hidden">
+<div class="absolute inset-0 bg-primary/20 z-10"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-20"></div>
+<img alt="Scenic Highway" class="w-full h-full object-cover" data-alt="A wide-angle panoramic view of a modern luxury tour bus driving along a scenic mountain highway during the golden hour. The landscape is bathed in soft, warm orange sunlight that highlights the sleek metallic green exterior of the bus. The overall mood is peaceful and professional, emphasizing a comfortable travel experience in a high-quality, modern corporate style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDew-f0OC6-dMXxxTomIAtMbMwRC0o_2Wm9agko9i4HzdwagppnVEDusVDslkq24HJLseAMCT3dYmaDBt9-QJJ4A1rptPFTfnXw2deZ5k20Ww6TxHfrSlyLXpdz24kp9GPztnWGfFvXv6VS5rO-XRbui3toG2WGZPzNnGEnV-SJVVl6VPEBVn_OvsslY5oC9LnH5rS0sYK7RtmbBaRyG38yptVuV8p9OzMrDP5K6TyymdvjczpPEbEQeyJQm0m1t3T-I3sm9Wk790U"/>
+<div class="absolute inset-0 z-30 flex flex-col justify-center items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h1 class="text-white font-headline-xl text-headline-xl mb-stack-sm drop-shadow-lg">Bạn muốn đi đâu hôm nay?</h1>
+<p class="text-white font-body-lg text-body-lg opacity-90">Đặt vé xe khách nhanh chóng và an toàn.</p>
+</div>
+<!-- Search Card -->
+<div class="w-full max-w-5xl bg-surface-container-lowest rounded-xl shadow-xl p-stack-md md:p-stack-lg mt-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-3 space-y-1">
+<label class="text-label-sm font-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Điểm đi
+                        </label>
+<input class="w-full border border-outline-variant rounded-lg p-3 font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none" type="text" value="TP. Hồ Chí Minh"/>
+</div>
+<div class="md:col-span-1 flex justify-center pb-3">
+<button class="bg-surface-container-high p-2 rounded-full hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="swap_horiz">swap_horiz</span>
+</button>
+</div>
+<div class="md:col-span-3 space-y-1">
+<label class="text-label-sm font-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="near_me">near_me</span> Điểm đến
+                        </label>
+<input class="w-full border border-outline-variant rounded-lg p-3 font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Bạn muốn đến đâu?" type="text"/>
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="text-label-sm font-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span> Ngày đi
+                        </label>
+<input class="w-full border border-outline-variant rounded-lg p-3 font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none" type="date"/>
+</div>
+<div class="md:col-span-3">
+<button class="w-full bg-tertiary-container hover:bg-tertiary text-white font-headline-sm text-headline-sm py-4 px-6 rounded-lg shadow-md transition-all active:scale-[0.98]">
+                            Tìm chuyến xe
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Sections -->
+<div class="max-w-container-max mx-auto px-margin-desktop py-16 space-y-16">
+<!-- Recent Booking Mini Card -->
+<section>
+<div class="flex items-center justify-between mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Tiếp tục đặt vé</h2>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-xl border border-outline-variant flex items-center gap-stack-md max-w-md shadow-sm">
+<div class="bg-primary-container p-3 rounded-lg text-on-primary-container">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-headline-sm">TP.HCM → Đà Lạt</h3>
+<p class="text-body-sm text-on-surface-variant">Tìm kiếm gần nhất cách đây 2 giờ</p>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</section>
+<!-- Popular Routes Bento Grid -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Tuyến phổ biến</h2>
+<p class="text-body-md text-on-surface-variant">Các chuyến xe chất lượng được nhiều người lựa chọn</p>
+</div>
+<button class="text-primary font-label-md flex items-center gap-1">
+                    Xem tất cả <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-[600px]">
+<!-- Main Bento Card -->
+<div class="md:col-span-8 relative rounded-xl overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A lush tropical landscape showing the misty mountains of Da Lat, Vietnam, at dawn. The morning light is soft and ethereal, filtering through pine trees. The image captures a sense of tranquility and adventure, using a rich palette of deep forest greens and soft morning blues, matching the clean corporate travel aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT3cKYEAiO82FVlK9JgK-2BK-n_I1WutlNrqarsHGOyCDWUDnfeodQ_zwxFuag3e2xMyWnAMOQZlfR7rYAY_3SXDAn4aV_xwCakc6utYYBky4CwsCJINMiLbSJdtEnHy-xZyCVU6VuDDzNGUDUwtTnX2tbvQb0E1V3l95jSaKq8mbsxvWwScEW8f6r7SkvK3VA9_6Ko9LjzMPd8T7YPGfDwZRl_kwqPIHC3fYWietaXeY6qBL8uMdFVuj2_7w9MapAuvXkxNG12lc5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-lg">
+<span class="bg-tertiary-container text-white text-label-sm font-label-sm px-3 py-1 rounded-full mb-2 inline-block">Bán chạy nhất</span>
+<h3 class="text-white font-headline-xl text-headline-xl">TP. Hồ Chí Minh đi Đà Lạt</h3>
+<p class="text-white/80 font-body-md text-body-md">Chỉ từ 300.000đ • 6 giờ</p>
+</div>
+</div>
+<!-- Right Stack Bento Cards -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<div class="h-1/2 relative rounded-xl overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="The vibrant and colorful coastal city of Da Nang at night, with bright neon lights reflecting off the river. The atmosphere is energetic and modern, showcasing a premium urban travel destination. The lighting is high-contrast with deep blues and brilliant electric yellows, reflecting a sophisticated and efficient travel brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6j2V-a1xp2fGNwqN-HUKKIzhW8jqLt04tOxyJyOs_6aRzEoPChoCPEgWvrmMjGKnAgBD4rU8ZkCveBQLHonOFPkhMBOIpCj1i-GiZDOBB3m5TLfmaSOR2v7H1AzP4xm2Fu_hTDi7ImhuXNtpE9Qqpy7j0jCiXGokkE3KlyamVPjgMHwt7uWqnHpHWLpd5_CnhuLO8pySaSGy3JWw_MAXowvnH-rmkx68uqfU1Xuro3jWeswG6wk3aZR_XkeHqWL5Ef0yfGzFgfSll"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-md">
+<h3 class="text-white font-headline-md text-headline-md">Hà Nội đi Đà Nẵng</h3>
+<p class="text-white/80 font-body-sm text-body-sm">Từ 600.000đ • 12 giờ</p>
+</div>
+</div>
+<div class="h-1/2 relative rounded-xl overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A beautiful white sandy beach in Nha Trang with turquoise waters under a clear, bright blue sky. The scene is refreshing and welcoming, illuminated by brilliant midday sun. The image uses a clean, vibrant color palette of azure and pristine white, aligned with a high-end, reliable travel service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp6zb5LcCKy0U9yfqxsVBTtxYt2GsNC4dEWE2SCKxIJejr834aNQFeJEdoOzZhUTt7MGmxIJH8_F3ll5KO32rn5Gd23ZmMWslshfq1egpU3aCV1SXjGHXPFRou9z-vxXi7m6buIRcmdyL2K9Xt385D_AURNVeI6BjSskMiAXipp5iilPlP5PVsdD-EYWlgrayZi0i4PhZsopVxKoVHl1rF90a5bdcqHksiUKUJf8-wAPNahSIgO81oxL6OYSY4cEJfIBWPC52bw-WD"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-md">
+<h3 class="text-white font-headline-md text-headline-md">TP.HCM đi Nha Trang</h3>
+<p class="text-white/80 font-body-sm text-body-sm">Từ 350.000đ • 8 giờ</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Grid -->
+<section class="bg-surface-container py-12 rounded-2xl px-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg text-center">
+<div class="space-y-4">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto text-primary shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="verified_user">verified_user</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Thanh toán an toàn</h4>
+<p class="text-body-sm text-on-surface-variant px-4">Mọi giao dịch đều được mã hóa và xử lý qua cổng thanh toán uy tín.</p>
+</div>
+<div class="space-y-4">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto text-primary shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="confirmation_number">confirmation_number</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Vé điện tử tức thì</h4>
+<p class="text-body-sm text-on-surface-variant px-4">Nhận vé ngay qua email và SMS sau khi đặt chỗ thành công.</p>
+</div>
+<div class="space-y-4">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto text-primary shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="support_agent">support_agent</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Hỗ trợ 24/7</h4>
+<p class="text-body-sm text-on-surface-variant px-4">Đội ngũ hỗ trợ luôn sẵn sàng giúp đỡ bạn trong suốt hành trình.</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant mt-20">
+<div class="w-full py-stack-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-stack-lg">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="text-headline-sm font-headline-sm font-bold text-on-surface">Bus Ticket System</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2024 Bus Ticket System. Bảo lưu mọi quyền.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-secondary transition-colors" href="#">Điều khoản</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-secondary transition-colors" href="#">Chính sách bảo mật</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-secondary transition-colors" href="#">Liên hệ</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-secondary transition-colors" href="#">Câu hỏi thường gặp</a>
+</div>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>

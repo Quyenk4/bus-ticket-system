@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Đăng ký - Hệ thống vé xe khách</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed-dim": "#b8c4ff",
+                      "secondary": "#3755c3",
+                      "surface-tint": "#006a61",
+                      "on-surface-variant": "#3d4947",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#b05e3d",
+                      "surface": "#f9f9ff",
+                      "surface-container-highest": "#dce2f3",
+                      "on-surface": "#151c27",
+                      "inverse-on-surface": "#ebf1ff",
+                      "surface-dim": "#d3daea",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#f9f9ff",
+                      "primary-container": "#008378",
+                      "on-tertiary-fixed": "#370e00",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#ffb59a",
+                      "on-primary-fixed-variant": "#005049",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed": "#001453",
+                      "surface-container-high": "#e2e8f8",
+                      "on-secondary-container": "#00217a",
+                      "tertiary": "#924628",
+                      "secondary-container": "#708cfd",
+                      "surface-container-low": "#f0f3ff",
+                      "surface-variant": "#dce2f3",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed": "#89f5e7",
+                      "on-primary-fixed": "#00201d",
+                      "on-secondary-fixed-variant": "#173bab",
+                      "inverse-surface": "#2a313d",
+                      "outline": "#6d7a77",
+                      "on-tertiary-container": "#fffbff",
+                      "primary-fixed-dim": "#6bd8cb",
+                      "inverse-primary": "#6bd8cb",
+                      "primary": "#00685f",
+                      "tertiary-fixed": "#ffdbce",
+                      "background": "#f9f9ff",
+                      "on-background": "#151c27",
+                      "surface-container": "#e7eefe",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#773215",
+                      "secondary-fixed": "#dde1ff",
+                      "on-error-container": "#93000a",
+                      "outline-variant": "#bcc9c6",
+                      "on-primary-container": "#f4fffc"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "margin-desktop": "32px",
+                      "stack-lg": "24px",
+                      "base": "4px",
+                      "stack-md": "16px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "stack-sm": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Inter"],
+                      "headline-xl-mobile": ["Inter"],
+                      "headline-xl": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-lg-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "headline-xl-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                      "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center p-margin-mobile md:p-margin-desktop font-body-md">
+<!-- Main Registration Container -->
+<main class="w-full max-w-[480px]">
+<!-- Centered Branding and Title -->
+<div class="text-center mb-stack-lg">
+<div class="inline-flex items-center gap-2 mb-stack-sm">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="directions_bus">directions_bus</span>
+<span class="text-headline-lg font-headline-lg text-primary">Bus Ticket System</span>
+</div>
+<h1 class="text-headline-md font-headline-md text-on-surface">Tạo tài khoản</h1>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Tham gia cùng chúng tôi để trải nghiệm đặt vé xe nhanh chóng trên toàn quốc.</p>
+</div>
+<!-- Registration Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_6px_-1px_rgb(0,0,0,0.1)] p-8 border border-outline-variant/30">
+<form class="space-y-stack-md">
+<!-- Full Name Field -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1.5" for="full_name">Họ và tên</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="person">person</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none text-body-md placeholder:text-outline/60" id="full_name" name="full_name" placeholder="Nguyễn Văn A" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1.5" for="email">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="mail">mail</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none text-body-md placeholder:text-outline/60" id="email" name="email" placeholder="ten@vidu.com" type="email"/>
+</div>
+</div>
+<!-- Phone Number Field -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1.5" for="phone">Số điện thoại</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="call">call</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none text-body-md placeholder:text-outline/60" id="phone" name="phone" placeholder="090 123 4567" type="tel"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1.5" for="password">Mật khẩu</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="lock">lock</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none text-body-md placeholder:text-outline/60" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1.5" for="confirm_password">Xác nhận mật khẩu</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="verified_user">verified_user</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none text-body-md placeholder:text-outline/60" id="confirm_password" name="confirm_password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<!-- Terms and Conditions Placeholder -->
+<div class="flex items-center gap-2 py-2">
+<input class="w-4 h-4 text-primary border-outline-variant rounded focus:ring-primary" id="terms" name="terms" type="checkbox"/>
+<label class="text-body-sm font-body-sm text-on-surface-variant" for="terms">Tôi đồng ý với <a class="text-primary hover:underline" href="#">Điều khoản</a> và <a class="text-primary hover:underline" href="#">Chính sách bảo mật</a>.</label>
+</div>
+<!-- Primary CTA -->
+<button class="w-full bg-tertiary-container hover:bg-tertiary text-on-tertiary-container py-3 rounded-lg font-headline-sm transition-all shadow-md active:scale-[0.98] mt-stack-sm" type="submit">
+                Đăng ký
+            </button>
+</form>
+<!-- Login Redirect -->
+<div class="text-center mt-stack-lg">
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                Đã có tài khoản? 
+                <a class="text-primary font-bold hover:underline" href="#">Đăng nhập</a>
+</p>
+</div>
+</div>
+<!-- Footer Help -->
+<footer class="mt-stack-lg flex justify-between items-center text-label-sm font-label-sm text-outline px-4">
+<span>© 2024 Bus Ticket System</span>
+<div class="flex gap-4">
+<a class="hover:text-primary transition-colors" href="#">Cần hỗ trợ?</a>
+<a class="hover:text-primary transition-colors" href="#">Liên hệ CSKH</a>
+</div>
+</footer>
+</main>
+<!-- Side Graphic (Desktop Only) -->
+<div class="hidden lg:block fixed left-12 bottom-12 max-w-sm">
+<div class="bg-surface-container p-6 rounded-xl border border-outline-variant/30 backdrop-blur-sm opacity-80">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="confirmation_number">confirmation_number</span>
+</div>
+<div class="text-headline-sm font-headline-sm">Đặt vé nhanh chóng</div>
+</div>
+<p class="text-body-sm text-on-surface-variant">Đăng ký ngay để lưu thông tin hành khách và trải nghiệm thanh toán 1-chạm cho chuyến đi tiếp theo.</p>
+</div>
+</div>
+</body></html>

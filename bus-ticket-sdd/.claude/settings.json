@@ -1,0 +1,36 @@
+{
+  "agent": {
+    "name": "BusTicket-Architect",
+    "description": "Chuyên gia thiết kế và lập trình hệ thống bán vé xe khách theo chuẩn SDD",
+    "rules_path": ".claude/rules",
+    "capabilities": {
+      "file_read": true,
+      "file_write": true,
+      "terminal_execute": true,
+      "web_search": true
+    },
+    "restrictions": {
+        "denied_folders": [
+            "**/node_modules",
+            "**/target",
+            "**/.git"
+        ],
+        "denied_files": [
+            "**/.env",
+            "**/application.properties",
+            "**/secrets.json"
+        ],
+        "protected_commands": [
+            "rm -rf",
+            "drop database",
+            "format"
+        ]
+    }
+  },
+  "format_on_save": true,
+  "standards": {
+    "indentation": 2,
+    "line_length": 100,
+    "newline_at_eof": true
+  }
+}

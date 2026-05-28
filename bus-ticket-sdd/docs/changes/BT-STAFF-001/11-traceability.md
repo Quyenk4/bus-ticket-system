@@ -1,0 +1,16 @@
+# Ma trận Truy vết Yêu cầu Phân hệ Nhân viên - BT-STAFF-001
+
+Bảng ma trận dưới đây thiết lập mối tương quan truy vết giữa các yêu cầu nghiệp vụ (Requirements), các thành phần lập trình (Implementation) và kịch bản kiểm xác đầu ra (Verification):
+
+| Mã Yêu Cầu | Nội dung Yêu Cầu Nghiệp Vụ | Thành phần Triển khai (Code) | Kịch Bản Kiểm Thử Xác Minh | Trạng Thái |
+| :--- | :--- | :--- | :--- | :--- |
+| **REQ-STF-01** | Tạo hồ sơ nhân viên thành công, hỗ trợ tự sinh mã | `createStaffProfile` trong [StaffProfileServiceImpl.java](file:///c:/Doan/bus-ticket-be/src/main/java/com/quyen/bus_ticket_be/service/impl/StaffProfileServiceImpl.java) | `createStaffProfile_AutoGenerateStaffCode_Success` trong `StaffProfileServiceTest` | Hoàn thành |
+| **REQ-STF-02** | Đồng bộ hóa Email lấy từ tài khoản `User` liên kết làm gốc | `validateAndGetUserLinkage` trong [StaffProfileServiceImpl.java](file:///c:/Doan/bus-ticket-be/src/main/java/com/quyen/bus_ticket_be/service/impl/StaffProfileServiceImpl.java) | Kiểm thử liên kết `linkUser` đồng bộ hóa `email` tự động | Hoàn thành |
+| **REQ-STF-03** | Chốt chặn chỉ cho phép liên kết tài khoản `User` có vai trò `STAFF` | logic kiểm tra `user.getRoles()` trong `validateAndGetUserLinkage` | `linkUser_RoleDriverRejected_ThrowsException` và `linkUser_RoleAdminRejected_ThrowsException` | Hoàn thành |
+| **REQ-STF-04** | Ngăn chặn tài khoản liên kết trùng chéo Tài xế và Nhân viên | kiểm tra `user.getDriver() != null` trong `validateAndGetUserLinkage` | `linkUser_RoleDriverRejected_ThrowsException` (ngăn cản DriverProfile) | Hoàn thành |
+| **REQ-STF-05** | Chặn các thao tác nghiệp vụ trên hồ sơ nhân sự bị xóa mềm | logic kiểm tra `deletedAt != null` trong `updateStaffProfile` và `linkUser` | `updateStaffProfile` ném lỗi `STAFF_PROFILE_NOT_FOUND` | Hoàn thành |
+| **REQ-STF-06** | Xóa mềm giải phóng khóa liên kết người dùng đăng nhập | `deleteStaffProfile` thực hiện `profile.setUser(null)` | Xác minh DB trường `user_id` cập nhật thành `null` sau khi xóa | Hoàn thành |
+| **REQ-STF-07** | Cho phép nhân viên mới tái sử dụng SĐT của hồ sơ cũ đã xóa mềm | `existsByPhoneAndDeletedAtIsNull` trong [StaffProfileRepository.java](file:///c:/Doan/bus-ticket-be/src/main/java/com/quyen/bus_ticket_be/repository/StaffProfileRepository.java) | `existsByPhone_SoftDeletedPhoneReuseAllowed_Success` trong `StaffProfileServiceTest` | Hoàn thành |
+| **REQ-STF-08** | Ngăn chặn lỗi hiệu năng N+1 truy vấn tài khoản người dùng liên kết | `@Query` kết hợp `LEFT JOIN FETCH` trong [StaffProfileRepository.java](file:///c:/Doan/bus-ticket-be/src/main/java/com/quyen/bus_ticket_be/repository/StaffProfileRepository.java) | `TC-BE-STF-008` (Truy xuất JOIN FETCH 1 câu SQL) | Hoàn thành |
+| **REQ-STF-09** | Bảo mật API cấp Method và chuẩn hóa ApiResponse thành công | Phân quyền `@PreAuthorize` tại [StaffProfileController.java](file:///c:/Doan/bus-ticket-be/src/main/java/com/quyen/bus_ticket_be/controller/StaffProfileController.java) | `TC-BE-STF-009` (Chặn quyền CLIENT/DRIVER trả về 403) | Hoàn thành |
+| **REQ-STF-10** | Dữ liệu mẫu Seeder lũy đẳng cao, tự động liên kết tài khoản | [StaffProfileSeeder.java](file:///c:/Doan/bus-ticket-be/src/main/java/com/quyen/bus_ticket_be/seeder/StaffProfileSeeder.java) | `StaffProfileSeeder` chạy độc lập, tự động gán `staff@test.com` | Hoàn thành |

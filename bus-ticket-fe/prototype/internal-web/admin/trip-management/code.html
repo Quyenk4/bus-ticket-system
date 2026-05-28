@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-background": "#151c27",
+                "inverse-primary": "#6bd8cb",
+                "secondary": "#3755c3",
+                "primary-container": "#008378",
+                "outline": "#6d7a77",
+                "error": "#ba1a1a",
+                "tertiary-container": "#b05e3d",
+                "on-primary-fixed-variant": "#005049",
+                "on-secondary-fixed": "#001453",
+                "on-primary-fixed": "#00201d",
+                "surface-variant": "#dce2f3",
+                "tertiary": "#924628",
+                "surface-bright": "#f9f9ff",
+                "surface-dim": "#d3daea",
+                "on-tertiary-fixed": "#370e00",
+                "inverse-on-surface": "#ebf1ff",
+                "outline-variant": "#bcc9c6",
+                "on-primary": "#ffffff",
+                "on-error-container": "#93000a",
+                "tertiary-fixed": "#ffdbce",
+                "primary": "#00685f",
+                "surface-container": "#e7eefe",
+                "surface": "#f9f9ff",
+                "on-surface-variant": "#3d4947",
+                "on-tertiary": "#ffffff",
+                "primary-fixed": "#89f5e7",
+                "background": "#f9f9ff",
+                "on-tertiary-fixed-variant": "#773215",
+                "secondary-container": "#708cfd",
+                "tertiary-fixed-dim": "#ffb59a",
+                "surface-container-low": "#f0f3ff",
+                "surface-tint": "#006a61",
+                "on-tertiary-container": "#fffbff",
+                "on-secondary-container": "#00217a",
+                "inverse-surface": "#2a313d",
+                "error-container": "#ffdad6",
+                "on-error": "#ffffff",
+                "secondary-fixed": "#dde1ff",
+                "on-primary-container": "#f4fffc",
+                "on-secondary-fixed-variant": "#173bab",
+                "secondary-fixed-dim": "#b8c4ff",
+                "primary-fixed-dim": "#6bd8cb",
+                "surface-container-highest": "#dce2f3",
+                "on-secondary": "#ffffff",
+                "surface-container-high": "#e2e8f8",
+                "on-surface": "#151c27",
+                "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "stack-sm": "8px",
+                "gutter": "24px",
+                "base": "4px",
+                "margin-mobile": "16px",
+                "container-max": "1280px",
+                "margin-desktop": "32px",
+                "stack-lg": "24px",
+                "stack-md": "16px"
+            },
+            "fontFamily": {
+                "headline-xl": ["Inter"],
+                "headline-lg": ["Inter"],
+                "body-md": ["Inter"],
+                "headline-md": ["Inter"],
+                "body-sm": ["Inter"],
+                "body-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "label-sm": ["Inter"],
+                "headline-sm": ["Inter"]
+            },
+            "fontSize": {
+                "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- Shell: SideNavBar -->
+<aside class="flex flex-col h-full border-r border-outline-variant w-64 fixed left-0 top-0 bg-surface-container-low z-50">
+<div class="p-6">
+<h1 class="font-headline-md text-headline-md font-black text-primary uppercase tracking-tighter">Điều Hành Xe Buýt</h1>
+</div>
+<nav class="flex-1 mt-4">
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mx-2 hover:bg-surface-container-high transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Tổng quan</span>
+</a>
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-lg px-4 py-3 mx-2 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-md text-label-md">Lịch trình</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mx-2 hover:bg-surface-container-high transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span class="font-label-md text-label-md">Quản lý vé</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mx-2 hover:bg-surface-container-high transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-label-md text-label-md">Người dùng</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mx-2 hover:bg-surface-container-high transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="assessment">assessment</span>
+<span class="font-label-md text-label-md">Báo cáo</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mx-2 hover:bg-surface-container-high transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Cài đặt</span>
+</a>
+</nav>
+<div class="p-4 border-t border-outline-variant">
+<div class="flex items-center gap-3 mb-6 px-2">
+<img alt="Ảnh đại diện quản trị viên" class="w-10 h-10 rounded-full bg-surface-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlJAWQOqs25pbFV79yf0g3R8ayg7mUvnjvTyH96rNBcmqguoRUzCLKW_7VpSkmH9Lp2CYG8zUmqDIR3yfp4GmVn3aAnI47UaxuUJm9nEXvVj_aur34ZMGdhGUqBccjH9zsfyc5R91IpW2VI7qZoUMFaQwaX_cdBmb4GafQFQFHUkcud7AunzC5tBQrXYAW5LpDH20grtA36ceu38VKKDwiBrPqdq0rc9cs3AQkfeQRCSomfw-AsWV3p5vafl_kqKvfDkiAT03ex4ju"/>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">Nguyễn Văn A</p>
+<p class="text-xs text-on-surface-variant">Quản trị viên</p>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span class="font-label-md text-label-md">Tạo chuyến mới</span>
+</button>
+<a class="flex items-center gap-3 text-error mt-4 px-4 py-3 hover:bg-error-container/10 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-label-md text-label-md">Đăng xuất</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen">
+<!-- Shell: TopAppBar -->
+<header class="sticky top-0 z-40 flex justify-between items-center w-full px-margin-desktop bg-surface h-16 shadow-sm">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full font-body-sm text-body-sm focus:ring-2 focus:ring-primary" placeholder="Tìm kiếm mã chuyến hoặc tuyến xe..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant mx-2"></div>
+<img alt="Ảnh đại diện người dùng" class="w-8 h-8 rounded-full border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAze9ZvjyPwuD5C_VuEMVPy-z19WhaQ8ZUdRO1Zk5MxjXBpcxcYbci6ZFA5q9htCn1exSO3DuDoy9Cgu3JosDHpDzt8teGRIqciK6YEXCQ4wbHIajP8TYD4pckPedCcq5EaSCiUQUg4DsBJ6daufCEEbHIehBBnKt06PjRTPF6EZQukW-bn8GoUPHa2AbujOAuR2-WXHb3n34ieFZVmlRERBFwB4KYyMYya3ghI2xxQp7KpKjk21UQM6VPzcje2fWlU-jF_sYDOQ9L_"/>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="p-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Quản lý lịch trình chuyến xe</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Theo dõi và điều phối các chuyến xe trong ngày</p>
+</div>
+</div>
+<!-- Bento Filter Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-stack-lg">
+<div class="md:col-span-8 bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-outline-variant/30">
+<h3 class="font-label-sm text-label-sm uppercase text-outline mb-4">Bộ lọc nâng cao</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Điểm đi</label>
+<select class="w-full p-3 bg-surface border border-outline-variant rounded-lg font-body-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+<option>Tất cả điểm đi</option>
+<option>TP. Hồ Chí Minh</option>
+<option>Đà Lạt</option>
+<option>Nha Trang</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Điểm đến</label>
+<select class="w-full p-3 bg-surface border border-outline-variant rounded-lg font-body-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+<option>Tất cả điểm đến</option>
+<option>Cần Thơ</option>
+<option>Vũng Tàu</option>
+<option>Phan Thiết</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Ngày khởi hành</label>
+<input class="w-full p-3 bg-surface border border-outline-variant rounded-lg font-body-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none" type="date"/>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 bg-primary-container p-6 rounded-xl shadow-sm flex flex-col justify-between text-on-primary-container relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-headline-sm text-headline-sm mb-2">Thống kê nhanh</h3>
+<p class="text-3xl font-black mb-1">124</p>
+<p class="font-label-md text-label-md opacity-80">Chuyến xe hôm nay</p>
+</div>
+<div class="mt-4 flex gap-2 relative z-10">
+<div class="px-2 py-1 bg-white/20 rounded text-[10px] font-bold">12 HOÃN</div>
+<div class="px-2 py-1 bg-white/20 rounded text-[10px] font-bold">98 ĐÚNG GIỜ</div>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-10 rotate-12" data-icon="directions_bus">directions_bus</span>
+</div>
+</div>
+<!-- Modern Table Layout -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low border-b border-outline-variant/50">
+<tr>
+<th class="px-6 py-4 font-label-sm text-label-sm text-outline uppercase">Mã chuyến</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-outline uppercase">Tuyến đường</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-outline uppercase">Thông tin xe</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-outline uppercase">Giờ khởi hành</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-outline uppercase">Trạng thái</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-outline uppercase text-center">Thao tác</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-5 font-label-md text-label-md font-bold text-primary">#BS-2045</td>
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Sài Gòn → Đà Lạt</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">310km • Cao tốc</span>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="directions_bus">directions_bus</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold">51B-123.45</span>
+<span class="text-[11px] px-1.5 py-0.5 bg-secondary/10 text-secondary rounded w-fit font-bold">GIƯỜNG NẰM 34</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">22:30</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">15/10/2023</span>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">
+<span class="w-1.5 h-1.5 rounded-full bg-green-500 mr-2"></span>
+                                        Đang chạy
+                                    </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex justify-center gap-2">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 hover:bg-error/10 text-error rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-5 font-label-md text-label-md font-bold text-primary">#BS-2048</td>
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Đà Lạt → Nha Trang</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">140km • Đèo Khánh Lê</span>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="directions_bus">directions_bus</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold">49A-098.76</span>
+<span class="text-[11px] px-1.5 py-0.5 bg-secondary/10 text-secondary rounded w-fit font-bold">LIMOUSINE 9</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">08:00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">16/10/2023</span>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500 mr-2"></span>
+                                        Chờ khởi hành
+                                    </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex justify-center gap-2">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 hover:bg-error/10 text-error rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-5 font-label-md text-label-md font-bold text-primary">#BS-2050</td>
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Nha Trang → Sài Gòn</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">450km • QL1A</span>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="directions_bus">directions_bus</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold">79B-555.55</span>
+<span class="text-[11px] px-1.5 py-0.5 bg-secondary/10 text-secondary rounded w-fit font-bold">GIƯỜNG NẰM 40</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">13:15</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">16/10/2023</span>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-error-container/40 text-error">
+<span class="w-1.5 h-1.5 rounded-full bg-error mr-2"></span>
+                                        Đã hủy
+                                    </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex justify-center gap-2">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+<button class="p-2 hover:bg-error/10 text-error rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-6 py-4 bg-surface-container-lowest border-t border-outline-variant/30 flex items-center justify-between">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hiển thị 1-3 trong số 48 chuyến xe</p>
+<div class="flex gap-1">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-primary text-on-primary font-bold text-xs">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-container-low text-xs">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-container-low text-xs">3</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Information Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-stack-lg">
+<div class="bg-white p-6 rounded-xl border border-outline-variant/30 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-600" data-icon="person">person</span>
+</div>
+<span class="text-green-600 text-xs font-bold">+12%</span>
+</div>
+<p class="text-on-surface-variant font-label-md text-label-md mb-1">Hành khách mới</p>
+<p class="text-2xl font-black text-on-surface">1,280</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant/30 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-600" data-icon="receipt_long">receipt_long</span>
+</div>
+<span class="text-green-600 text-xs font-bold">+5.2%</span>
+</div>
+<p class="text-on-surface-variant font-label-md text-label-md mb-1">Vé đã bán (24h)</p>
+<p class="text-2xl font-black text-on-surface">4,520</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant/30 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-teal-600" data-icon="payments">payments</span>
+</div>
+<span class="text-red-600 text-xs font-bold">-2.1%</span>
+</div>
+<p class="text-on-surface-variant font-label-md text-label-md mb-1">Doanh thu dự kiến</p>
+<p class="text-2xl font-black text-on-surface">850.5M</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>
